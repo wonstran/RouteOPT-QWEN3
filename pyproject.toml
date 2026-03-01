@@ -1,7 +1,7 @@
 [project]
 name = "routeopt"
 version = "0.1.0"
-description = "Roadway measurement route optimizer (nightly routing plans)."
+description = "Roadway measurement route optimizer (nightly routing plans). (QWEN3-regenerated variant)"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
